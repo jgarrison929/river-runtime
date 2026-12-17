@@ -25,7 +25,7 @@
     "dotenv": "^17.3.1",
     "fastify": "^5.8.2",
     "grammy": "^1.41.1",
-    "sqlite-vec": "0.1.7-alpha.2",
+    "sqlite-vec": "0.1.9",
     "yaml": "^2.8.2"
   },
   "devDependencies": {
