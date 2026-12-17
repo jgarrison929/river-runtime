@@ -16,7 +16,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
     "@fastify/multipart": "^9.4.0",
-    "@fastify/websocket": "^11.2.0",
+    "@fastify/websocket": "^11.3.8",
     "@grammyjs/runner": "^2.0.3",
     "@grammyjs/transformer-throttler": "^1.2.1",
     "better-sqlite3": "^12.8.0",
