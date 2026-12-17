@@ -19,7 +19,7 @@
     "@fastify/websocket": "^11.2.0",
     "@grammyjs/runner": "^2.0.3",
     "@grammyjs/transformer-throttler": "^1.2.1",
-    "better-sqlite3": "^12.8.0",
+    "better-sqlite3": "^13.2.0",
     "croner": "^10.0.1",
     "discord.js": "^14.25.1",
     "dotenv": "^17.3.1",
