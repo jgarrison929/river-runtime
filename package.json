@@ -23,7 +23,7 @@
     "croner": "^10.0.1",
     "discord.js": "^14.28.1",
     "dotenv": "^17.3.1",
-    "fastify": "^5.8.2",
+    "fastify": "^5.12.10",
     "grammy": "^1.48.0",
     "sqlite-vec": "0.1.9",
     "yaml": "^2.9.1"
