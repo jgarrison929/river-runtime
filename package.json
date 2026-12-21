@@ -14,7 +14,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.20.0",
+    "@anthropic-ai/sdk": "^1.22.0",
     "@fastify/multipart": "^9.4.0",
     "@fastify/websocket": "^11.3.8",
     "@grammyjs/runner": "^2.0.3",
