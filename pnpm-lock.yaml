@@ -27,8 +27,8 @@ importers:
         specifier: ^13.2.0
         version: 13.2.0
       croner:
-        specifier: ^11.2.0
-        version: 11.2.0
+        specifier: ^11.2.1
+        version: 11.2.1
       discord.js:
         specifier: ^14.28.1
         version: 14.28.1
@@ -825,8 +825,8 @@ packages:
     resolution: {integrity: sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ==}
     engines: {node: '>=18'}
 
-  croner@11.2.0:
-    resolution: {integrity: sha512-+Aq6/3KuXdJLKVS7sjykUMyqgfIOogCJwcaqhB/6QU/toTrOnEWNhr5EPblhms5Wx+rlOr63N9m7al6lQR0NrQ==}
+  croner@11.2.1:
+    resolution: {integrity: sha512-hjI6YpuuHXKEuNp6JvNqqtz0KUxgTFGBoqQQ9A77kN5kF+INZdQoqFI9J7nQF8H9LXK/vKMVBt27X2qSljrd5A==}
     engines: {node: '>=18.0'}
 
   debug@4.4.3:
@@ -1890,7 +1890,7 @@ snapshots:
 
   cookie@1.1.1: {}
 
-  croner@11.2.0: {}
+  croner@11.2.1: {}
 
   debug@4.4.3:
     dependencies:
